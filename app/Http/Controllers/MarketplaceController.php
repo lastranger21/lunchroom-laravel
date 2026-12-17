@@ -14,7 +14,7 @@ class MarketplaceController extends Controller
         if ($request->filled('location')) {
             $location = $request->location;
             $query->whereHas('merchant', function ($q) use ($location) {
-                $q->where('address', 'like', "%{$location}%");
+                 $q ->Where('address', 'like', "%{$location}%");
             });
         }
 
